@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harsh Kajani — Performance Marketing & Google Ads Specialist</title>
+<meta name="description" content="Head of Operations at Goranggo Solutions. 6+ years scaling Google Ads for US dental practices, D2C brands, and healthcare clients. Managing $8M+ in annual ad spend across 400+ accounts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0C0C0E;
+    --surface: #141418;
+    --surface-2: #1C1C22;
+    --border: #2A2A32;
+    --text: #E8E6E3;
+    --text-muted: #8A8A96;
+    --accent: #D4FF00;
+    --accent-dim: #D4FF0018;
+    --accent-glow: #D4FF0030;
+    --warm: #FF6B35;
+    --serif: 'DM Serif Display', Georgia, serif;
+    --sans: 'Outfit', system-ui, sans-serif;
+    --mono: 'JetBrains Mono', monospace;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--sans);
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    font-weight: 300;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: var(--bg);
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(20px);
+    background: #0C0C0Ecc;
+    border-bottom: 1px solid var(--border);
+    transition: all 0.3s ease;
+  }
+
+  .nav-logo {
+    font-family: var(--mono);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--accent);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.3s;
+  }
+
+  .nav-links a:hover { color: var(--accent); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 120px 80px 80px;
+    position: relative;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -200px;
+    right: -200px;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-content {
+    max-width: 900px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-tag {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--accent);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .hero-tag::before {
+    content: '';
+    display: inline-block;
+    width: 40px;
+    height: 1px;
+    background: var(--accent);
+  }
+
+  .hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(48px, 7vw, 88px);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -2px;
+    margin-bottom: 32px;
+  }
+
+  .hero h1 span {
+    color: var(--accent);
+  }
+
+  .hero-sub {
+    font-size: 20px;
+    color: var(--text-muted);
+    max-width: 640px;
+    line-height: 1.7;
+    margin-bottom: 48px;
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 48px;
+    flex-wrap: wrap;
+  }
+
+  .stat {
+    position: relative;
+  }
+
+  .stat-num {
+    font-family: var(--serif);
+    font-size: 44px;
+    color: var(--text);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 8px;
+    letter-spacing: 0.5px;
+  }
+
+  /* ── SECTIONS ── */
+  section {
+    padding: 100px 80px;
+    position: relative;
+  }
+
+  .section-label {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--accent);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .section-label::before {
+    content: '';
+    display: inline-block;
+    width: 24px;
+    height: 1px;
+    background: var(--accent);
+  }
+
+  .section-title {
+    font-family: var(--serif);
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 48px;
+    letter-spacing: -1px;
+  }
+
+  /* ── ABOUT ── */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: start;
+  }
+
+  .about-text p {
+    color: var(--text-muted);
+    font-size: 17px;
+    margin-bottom: 20px;
+    line-height: 1.8;
+  }
+
+  .about-text p strong {
+    color: var(--text);
+    font-weight: 500;
+  }
+
+  .about-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .detail-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    transition: border-color 0.3s;
+  }
+
+  .detail-card:hover {
+    border-color: var(--accent);
+  }
+
+  .detail-card h4 {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--accent);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  .detail-card p {
+    font-size: 15px;
+    color: var(--text);
+    font-weight: 400;
+  }
+
+  /* ── EXPERIENCE ── */
+  .experience-bg { background: var(--surface); }
+
+  .timeline {
+    max-width: 800px;
+    position: relative;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: linear-gradient(to bottom, var(--accent), var(--border));
+  }
+
+  .timeline-item {
+    padding-left: 48px;
+    padding-bottom: 56px;
+    position: relative;
+  }
+
+  .timeline-item:last-child { padding-bottom: 0; }
+
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -5px;
+    top: 8px;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 20px var(--accent-glow);
+  }
+
+  .timeline-date {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--accent);
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+  }
+
+  .timeline-role {
+    font-family: var(--serif);
+    font-size: 26px;
+    margin-bottom: 4px;
+  }
+
+  .timeline-company {
+    font-size: 15px;
+    color: var(--text-muted);
+    margin-bottom: 16px;
+    font-weight: 400;
+  }
+
+  .timeline-desc {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .timeline-desc ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .timeline-desc li {
+    padding-left: 20px;
+    position: relative;
+    margin-bottom: 8px;
+  }
+
+  .timeline-desc li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+
+  /* ── EXPERTISE ── */
+  .expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .expertise-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 36px;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .expertise-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transition: transform 0.4s ease;
+  }
+
+  .expertise-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-4px);
+  }
+
+  .expertise-card:hover::after {
+    transform: scaleX(1);
+  }
+
+  .expertise-icon {
+    font-size: 28px;
+    margin-bottom: 20px;
+    display: block;
+  }
+
+  .expertise-card h3 {
+    font-family: var(--serif);
+    font-size: 22px;
+    margin-bottom: 12px;
+    font-weight: 400;
+  }
+
+  .expertise-card p {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.7;
+  }
+
+  /* ── CASE STUDIES ── */
+  .cases-bg { background: var(--surface); }
+
+  .cases-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+  }
+
+  .case-card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 40px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .case-card:hover {
+    border-color: var(--accent);
+  }
+
+  .case-tag {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--accent);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    display: inline-block;
+    background: var(--accent-dim);
+    padding: 4px 12px;
+    border-radius: 4px;
+  }
+
+  .case-card h3 {
+    font-family: var(--serif);
+    font-size: 24px;
+    margin-bottom: 12px;
+    font-weight: 400;
+  }
+
+  .case-card p {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin-bottom: 20px;
+  }
+
+  .case-metrics {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .case-metric {
+    background: var(--surface-2);
+    padding: 12px 20px;
+    border-radius: 8px;
+  }
+
+  .case-metric .val {
+    font-family: var(--serif);
+    font-size: 24px;
+    color: var(--accent);
+  }
+
+  .case-metric .lbl {
+    font-size: 11px;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+    margin-top: 2px;
+  }
+
+  /* ── TOOLS ── */
+  .tools-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .tool-pill {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 10px 22px;
+    border-radius: 100px;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--text-muted);
+    transition: all 0.3s;
+    cursor: default;
+  }
+
+  .tool-pill:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-dim);
+  }
+
+  /* ── CONTENT ── */
+  .content-bg { background: var(--surface); }
+
+  .content-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .content-card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px;
+    transition: all 0.3s;
+  }
+
+  .content-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+  }
+
+  .content-card .icon {
+    font-size: 24px;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .content-card h3 {
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 8px;
+  }
+
+  .content-card p {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  /* ── CTA / CONTACT ── */
+  .contact {
+    text-align: center;
+    padding: 120px 80px;
+    position: relative;
+  }
+
+  .contact::before {
+    content: '';
+    position: absolute;
+    bottom: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .contact .section-title {
+    max-width: 600px;
+    margin: 0 auto 24px;
+  }
+
+  .contact p {
+    color: var(--text-muted);
+    font-size: 18px;
+    max-width: 500px;
+    margin: 0 auto 48px;
+  }
+
+  .contact-links {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .contact-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 32px;
+    border-radius: 100px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+  }
+
+  .contact-btn.primary {
+    background: var(--accent);
+    color: var(--bg);
+  }
+
+  .contact-btn.primary:hover {
+    box-shadow: 0 0 40px var(--accent-glow);
+    transform: translateY(-2px);
+  }
+
+  .contact-btn.secondary {
+    border: 1px solid var(--border);
+    color: var(--text);
+  }
+
+  .contact-btn.secondary:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    padding: 40px 80px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  footer p {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 24px;
+  }
+
+  .footer-links a {
+    font-size: 13px;
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+
+  .footer-links a:hover { color: var(--accent); }
+
+  /* ── DIVIDER ── */
+  .divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--border) 20%, var(--border) 80%, transparent);
+    margin: 0 80px;
+  }
+
+  /* ── ANIMATIONS ── */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 1024px) {
+    section, .hero, .contact, footer, nav { padding-left: 40px; padding-right: 40px; }
+    .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    .expertise-grid { grid-template-columns: 1fr 1fr; }
+    .cases-grid { grid-template-columns: 1fr; }
+    .content-grid { grid-template-columns: 1fr 1fr; }
+    .divider { margin: 0 40px; }
+  }
+
+  @media (max-width: 768px) {
+    section, .hero, .contact, footer, nav { padding-left: 24px; padding-right: 24px; }
+    .nav-links { display: none; }
+    .hero { min-height: auto; padding-top: 100px; padding-bottom: 60px; }
+    .hero h1 { font-size: 40px; letter-spacing: -1px; }
+    .hero-stats { gap: 32px; }
+    .stat-num { font-size: 32px; }
+    .about-details { grid-template-columns: 1fr; }
+    .expertise-grid { grid-template-columns: 1fr; }
+    .content-grid { grid-template-columns: 1fr; }
+    .contact-links { flex-direction: column; align-items: center; }
+    footer { flex-direction: column; gap: 16px; text-align: center; }
+    .divider { margin: 0 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">HK</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#expertise">Expertise</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content fade-in">
+    <div class="hero-tag">Performance Marketing Specialist</div>
+    <h1>Harsh <span>Kajani</span></h1>
+    <p class="hero-sub">Head of Operations — Google Ads at Goranggo Solutions. I lead a team of 15+ managing 400+ Google Ads accounts for US dental practices, with accountability for $8M+ in yearly ad spend.</p>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">6+</div>
+        <div class="stat-label">Years in Performance Marketing</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">400+</div>
+        <div class="stat-label">Google Ads Accounts Managed</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">$8M+</div>
+        <div class="stat-label">Annual Ad Spend Managed</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">15+</div>
+        <div class="stat-label">Team Members Led</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="fade-in">
+    <div class="section-label">About</div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p><strong>I'm a 24-year-old performance marketer based in Mumbai</strong> with deep specialization in Google Ads for the US dental and healthcare sector. I started working in digital marketing while most people my age were still figuring out what to study.</p>
+        <p>At Goranggo Solutions, I built and now run the entire Google Ads operations division — from hiring and training the team, to designing campaign architectures, to owning client-facing strategy across 400+ dental practice accounts.</p>
+        <p>Beyond dental, I work with D2C brands, healthcare accreditation organizations, and Indian travel and lifestyle businesses. I also run <strong>@harshkajani</strong> on Instagram where I create educational content on Google Ads and Meta Ads for marketers.</p>
+      </div>
+      <div class="about-details">
+        <div class="detail-card">
+          <h4>Location</h4>
+          <p>Mumbai, India</p>
+        </div>
+        <div class="detail-card">
+          <h4>Current Role</h4>
+          <p>Head of Operations — Google Ads</p>
+        </div>
+        <div class="detail-card">
+          <h4>Specialization</h4>
+          <p>US Dental / Healthcare Ads</p>
+        </div>
+        <div class="detail-card">
+          <h4>Content</h4>
+          <p>@harshkajani</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="experience-bg">
+  <div class="fade-in">
+    <div class="section-label">Career</div>
+    <div class="section-title">Experience</div>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-date">2022 — Present</div>
+        <div class="timeline-role">Head of Operations — Google Ads</div>
+        <div class="timeline-company">Goranggo Solutions Pvt Ltd</div>
+        <div class="timeline-desc">
+          <ul>
+            <li>Built and scaled the Google Ads division from the ground up — now managing 400+ accounts for US dental practices</li>
+            <li>Direct accountability for $8M+ in yearly ad spend across Search, P-Max, and Display campaigns</li>
+            <li>Lead a team of 15+ media buyers, training them on dental-specific ad strategy and account optimization</li>
+            <li>Developed SOPs covering ad copy across 10 dental specialties, competitive research frameworks, and offer strategy</li>
+            <li>Own client-facing strategy documents: competitive analysis, budget modeling, campaign architecture, ROI projections</li>
+            <li>Manage transitions of large account portfolios (e.g. Ansira — 40 dental accounts)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">2020 — 2022</div>
+        <div class="timeline-role">Performance Marketing Specialist</div>
+        <div class="timeline-company">Google Ads · Meta Ads · D2C & Healthcare</div>
+        <div class="timeline-desc">
+          <ul>
+            <li>Ran performance campaigns across Google and Meta for D2C, gifting, and lifestyle brands (Culturati.in, Nia Studio)</li>
+            <li>Built and managed Meta Ads for Indian travel and jewellery brands with sharp audience targeting</li>
+            <li>Worked on healthcare accreditation campaigns (AAA) — search, P-Max, email, social, and landing pages</li>
+            <li>Developed client reporting systems using Python (ReportLab) for scalable PDF reports</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">2019 — 2020</div>
+        <div class="timeline-role">Digital Marketing — Early Career</div>
+        <div class="timeline-company">Freelance & Agency Work</div>
+        <div class="timeline-desc">
+          <ul>
+            <li>Started running paid campaigns as a teenager, building foundational skills in Google Ads and Meta Ads</li>
+            <li>Worked with early clients across content strategy, social media, and performance marketing</li>
+            <li>Developed a strong interest in data-driven marketing and conversion optimization</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERTISE -->
+<section id="expertise">
+  <div class="fade-in">
+    <div class="section-label">What I Do</div>
+    <div class="section-title">Core Expertise</div>
+    <div class="expertise-grid">
+
+      <div class="expertise-card">
+        <span class="expertise-icon">🎯</span>
+        <h3>Google Ads — Dental & Healthcare</h3>
+        <p>Deep specialization in running high-performance Google Ads for US dental practices — from single-location offices to multi-location DSOs. Search, P-Max, Display, and YouTube campaigns built around patient acquisition.</p>
+      </div>
+
+      <div class="expertise-card">
+        <span class="expertise-icon">📊</span>
+        <h3>Campaign Architecture & Strategy</h3>
+        <p>Designing campaign structures that scale. Geo-targeting for affluent zip codes, call tracking attribution (INVOCA), competitive research, and budget allocation models that tie ad spend to patient ROI.</p>
+      </div>
+
+      <div class="expertise-card">
+        <span class="expertise-icon">⚡</span>
+        <h3>Meta Ads & Social Campaigns</h3>
+        <p>Running performance campaigns on Meta for D2C brands, travel companies (Trekkers Tribe), and jewellery businesses (Nia Studio). Ad creative strategy, audience building, and conversion optimization.</p>
+      </div>
+
+      <div class="expertise-card">
+        <span class="expertise-icon">👥</span>
+        <h3>Team Leadership & SOPs</h3>
+        <p>Built a 15+ person team from scratch. Created structured SOPs for ad copy across 10 dental specialties, QA processes, campaign launch checklists, and client communication standards.</p>
+      </div>
+
+      <div class="expertise-card">
+        <span class="expertise-icon">📈</span>
+        <h3>Client Strategy & Reporting</h3>
+        <p>End-to-end strategy documents for clients — competitive analysis, De Novo practice launches, performance reporting, and ROI-driven recommendations that inform business decisions.</p>
+      </div>
+
+      <div class="expertise-card">
+        <span class="expertise-icon">🛠️</span>
+        <h3>Landing Pages & CRO</h3>
+        <p>Building high-converting landing pages for dental clients, accreditation orgs, and D2C brands. Pattern matching to existing site designs, offer testing, and conversion rate optimization.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CASE STUDIES -->
+<section id="work" class="cases-bg">
+  <div class="fade-in">
+    <div class="section-label">Selected Work</div>
+    <div class="section-title">Projects & Case Studies</div>
+    <div class="cases-grid">
+
+      <div class="case-card">
+        <div class="case-tag">Dental — Google Ads</div>
+        <h3>Grant Orthodontics</h3>
+        <p>Identified that 74% of Google Ads attributed calls were from existing patients. Restructured campaign architecture and built a comprehensive two-part strategy to focus spend on genuine new patient acquisition.</p>
+        <div class="case-metrics">
+          <div class="case-metric">
+            <div class="val">74%</div>
+            <div class="lbl">Existing patient calls identified</div>
+          </div>
+          <div class="case-metric">
+            <div class="val">2-Part</div>
+            <div class="lbl">Strategy overhaul</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-tag">De Novo Launch</div>
+        <h3>Polished Smiles of Round Rock</h3>
+        <p>Produced a full competitive research report for a brand new dental practice launch in Round Rock, TX. Covered market analysis, competitor ad positioning, keyword landscape, and recommended campaign architecture.</p>
+        <div class="case-metrics">
+          <div class="case-metric">
+            <div class="val">Full</div>
+            <div class="lbl">Market research</div>
+          </div>
+          <div class="case-metric">
+            <div class="val">Launch</div>
+            <div class="lbl">Campaign strategy</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-tag">Healthcare — Multi-Channel</div>
+        <h3>AAA Accreditation</h3>
+        <p>Created P-Max and Search ad assets, Facebook ad copy for job listings and webinars, a re-engagement email campaign, landing page refresh, and HTML email templates for Mailchimp.</p>
+        <div class="case-metrics">
+          <div class="case-metric">
+            <div class="val">5+</div>
+            <div class="lbl">Campaign channels</div>
+          </div>
+          <div class="case-metric">
+            <div class="val">Full</div>
+            <div class="lbl">Creative suite</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-tag">Portfolio Transition</div>
+        <h3>Ansira — 40 Account Migration</h3>
+        <p>Led the transition of 40 dental accounts from Ansira, managing the full project documentation, team onboarding, and campaign handover to ensure zero performance disruption during migration.</p>
+        <div class="case-metrics">
+          <div class="case-metric">
+            <div class="val">40</div>
+            <div class="lbl">Accounts transitioned</div>
+          </div>
+          <div class="case-metric">
+            <div class="val">Zero</div>
+            <div class="lbl">Performance disruption</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section>
+  <div class="fade-in">
+    <div class="section-label">Tools & Platforms</div>
+    <div class="section-title">Tech Stack</div>
+    <div class="tools-wrap">
+      <span class="tool-pill">Google Ads</span>
+      <span class="tool-pill">Meta Ads Manager</span>
+      <span class="tool-pill">Google Analytics</span>
+      <span class="tool-pill">INVOCA Call Tracking</span>
+      <span class="tool-pill">Google Tag Manager</span>
+      <span class="tool-pill">Google Ads Transparency Center</span>
+      <span class="tool-pill">Meta Ads Library</span>
+      <span class="tool-pill">Looker Studio</span>
+      <span class="tool-pill">Mailchimp</span>
+      <span class="tool-pill">Canva</span>
+      <span class="tool-pill">Python (ReportLab)</span>
+      <span class="tool-pill">Claude AI</span>
+      <span class="tool-pill">HTML / CSS</span>
+      <span class="tool-pill">React (basics)</span>
+      <span class="tool-pill">Google Sheets (Advanced)</span>
+      <span class="tool-pill">SEMrush</span>
+      <span class="tool-pill">SpyFu</span>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTENT BRAND -->
+<section class="content-bg">
+  <div class="fade-in">
+    <div class="section-label">Content</div>
+    <div class="section-title">@harshkajani</div>
+    <p style="color: var(--text-muted); font-size: 17px; max-width: 640px; margin-bottom: 40px; line-height: 1.7;">Building a public-facing content brand on Instagram. Educational reels, guides, and breakdowns on Google Ads, Meta Ads, and performance marketing for practitioners.</p>
+    <div class="content-grid">
+
+      <div class="content-card">
+        <span class="icon">🎬</span>
+        <h3>Educational Reels</h3>
+        <p>Google Ads evolution, Smart Bidding deep-dives, Meta vs Google Ads comparisons, D2C category creation, and beginner ad strategy for Indian audiences.</p>
+      </div>
+
+      <div class="content-card">
+        <span class="icon">📄</span>
+        <h3>PDF Guides & Tools</h3>
+        <p>Google Ads Transparency Center guide, Meta Ads Library walkthrough, Google Ads budget calculator with Lead Gen vs E-Commerce toggle.</p>
+      </div>
+
+      <div class="content-card">
+        <span class="icon">📋</span>
+        <h3>90-Topic Content Calendar</h3>
+        <p>A structured editorial calendar covering beginner to advanced Google Ads and Meta Ads topics, designed for consistent weekly publishing.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="fade-in">
+    <div class="section-label" style="justify-content: center;">Let's Connect</div>
+    <div class="section-title">Working with me</div>
+    <p>Open to conversations about performance marketing strategy, Google Ads consulting, or team leadership roles in the paid media space.</p>
+    <div class="contact-links">
+      <a href="https://www.instagram.com/harshkajani" target="_blank" class="contact-btn primary">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+        @harshkajani
+      </a>
+      <a href="https://www.linkedin.com/in/harshkajani" target="_blank" class="contact-btn secondary">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn
+      </a>
+      <a href="mailto:harsh@goranggosolutions.com" class="contact-btn secondary">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
+        Email
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>&copy; 2026 Harsh Kajani. Built with craft.</p>
+  <div class="footer-links">
+    <a href="https://www.instagram.com/harshkajani" target="_blank">Instagram</a>
+    <a href="https://www.linkedin.com/in/harshkajani" target="_blank">LinkedIn</a>
+  </div>
+</footer>
+
+<script>
+  // Intersection Observer for fade-in animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // Smooth nav background on scroll
+  const nav = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+      nav.style.background = '#0C0C0Ef0';
+    } else {
+      nav.style.background = '#0C0C0Ecc';
+    }
+  });
+</script>
+
+</body>
+</html>
